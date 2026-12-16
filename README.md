@@ -1,11 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=180&section=header&text=Anurag%20Chaudhary&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%20Developer&descAlignY=55&descSize=18" alt="Header" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=180&section=header&text=Anurag%20Chaudhary&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=AI%20Engineer&descAlignY=55&descSize=18" alt="Header" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=560&lines=%3E+Building+full-stack+web+apps;%3E+React+%7C+Next.js+%7C+Node.js+%7C+TypeScript;%3E+Shipping+AI+%26+SaaS+side+projects;%3E+Always+learning%2C+always+building" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=560&lines=%3E+AI+Engineer;%3E+Building+LLM+apps+%26+AI+agents;%3E+RAG+%7C+Fine-tuning+%7C+MLOps;%3E+Python+%7C+PyTorch+%7C+LangChain" alt="Typing SVG" />
   </a>
 </p>
 
@@ -21,13 +21,13 @@
 
 ```ts
 const anurag = {
-  role:      "Full-Stack Developer",
-  location:  "India",
-  code:      ["JavaScript", "TypeScript", "Python", "Java", "C++", "PHP"],
-  focus:     ["Web apps", "SaaS", "AI tools", "Browser extensions"],
-  learning:  ["System design", "Cloud & DevOps"],
-  askMeAbout:["React", "Next.js", "Node.js", "Databases"],
-  funFact:   "I debug faster with coffee ☕",
+  role:       "AI Engineer",
+  location:   "India",
+  code:       ["Python", "TypeScript", "JavaScript", "Java", "C++"],
+  focus:      ["LLM apps", "AI agents", "RAG pipelines", "ML models in production"],
+  stack:      ["PyTorch", "TensorFlow", "LangChain", "Hugging Face", "OpenAI / Claude APIs"],
+  shipsWith:  ["FastAPI", "Next.js", "Docker", "AWS"],
+  currently:  "Building AI products end to end",
 };
 ```
 
@@ -35,12 +35,25 @@ const anurag = {
 
 ### `$ ls ./skills`
 
-**Languages**
+**AI / ML**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp,php&theme=dark" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv&theme=dark" alt="AI and ML" />
+</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
 </p>
 
-**Frontend**
+**Languages**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,ts,js,java,cpp,php&theme=dark" alt="Languages" />
+</p>
+
+**Web**
 <p align="left">
   <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap&theme=dark" alt="Frontend" />
 </p>
@@ -86,8 +99,8 @@ const anurag = {
 ### `$ ping anurag`
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/anurag-chaudhary"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:chaudharyanurag801@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/ukatospeaks"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
