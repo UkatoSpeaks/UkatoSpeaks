@@ -101,11 +101,20 @@ I'm an **AI Engineer** from India who ships AI products end to end: the model wo
 ### `$ git log --stats`
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=UkatoSpeaks&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff" alt="GitHub stats" height="165" />
-  <img src="https://streak-stats.demolab.com/?user=UkatoSpeaks&theme=github-dark-blue&hide_border=true&background=0D1117&cache_seconds=86400" alt="GitHub streak" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=UkatoSpeaks&show_icons=true&rank_icon=github&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff" alt="GitHub stats" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=UkatoSpeaks&theme=github-dark-blue&hide_border=true&background=0D1117&cache_seconds=86400" alt="GitHub streak" width="49%" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UkatoSpeaks&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff" alt="Top languages" height="140" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UkatoSpeaks&layout=compact&langs_count=10&card_width=600&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff" alt="Top languages" width="70%" />
+</p>
+
+### `$ git log --graph`
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/39d353/UkatoSpeaks" alt="Contribution heatmap" width="100%" />
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph-cyan.vercel.app/graph?username=UkatoSpeaks&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&area_color=1f6feb&hide_border=true&custom_title=Daily%20contributions" alt="Daily contributions graph" width="100%" />
 </p>
 
 <p align="center">
