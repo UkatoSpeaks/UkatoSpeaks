@@ -58,7 +58,7 @@ I'm an **AI Engineer** from India who ships AI products end to end: the model wo
       <img src="https://img.shields.io/badge/DeepEval-6E40C9?style=flat-square" alt="DeepEval" />
       <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
       <br/><br/>
-      <a href="EVAL-LIVE-LINK"><b>Live demo</b></a> · <a href="https://github.com/UkatoSpeaks/AI_Evaluation_System">Code</a>
+      <a href="https://github.com/UkatoSpeaks/AI_Evaluation_System">Code</a>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/UkatoSpeaks/AI_RAG_EVALUATION_SYSTEM">📊 RAG Evaluation System</a></h4>
@@ -110,11 +110,13 @@ I'm an **AI Engineer** from India who ships AI products end to end: the model wo
 
 ### `$ git log --graph`
 
+<!-- Drawn from GitHub's own contribution data by .github/workflows/heatmap.yml -->
 <p align="center">
-  <img src="https://ghchart.rshah.org/39d353/UkatoSpeaks" alt="Contribution heatmap" width="100%" />
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph-cyan.vercel.app/graph?username=UkatoSpeaks&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&area_color=1f6feb&hide_border=true&custom_title=Daily%20contributions" alt="Daily contributions graph" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/UkatoSpeaks/UkatoSpeaks/output/heatmap-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UkatoSpeaks/UkatoSpeaks/output/heatmap-light.svg" />
+    <img alt="GitHub contribution heatmap" src="https://raw.githubusercontent.com/UkatoSpeaks/UkatoSpeaks/output/heatmap-dark.svg" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
