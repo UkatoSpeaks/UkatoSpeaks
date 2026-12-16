@@ -55,7 +55,7 @@ const anurag = {
 
 **Web**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap&theme=dark" alt="Frontend" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap&theme=dark" alt="Web" />
 </p>
 
 **Backend & Databases**
@@ -87,7 +87,7 @@ const anurag = {
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ukatospeaks&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1" alt="GitHub trophies" />
+  <img src="https://github-profile-trophy-kappa.vercel.app/?username=UkatoSpeaks&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="GitHub trophies" />
 </p>
 
 <p align="center">
@@ -109,9 +109,9 @@ const anurag = {
 <!-- Snake: generated daily by .github/workflows/snake.yml into the "output" branch -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ukatospeaks/ukatospeaks/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ukatospeaks/ukatospeaks/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/ukatospeaks/ukatospeaks/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/UkatoSpeaks/UkatoSpeaks/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UkatoSpeaks/UkatoSpeaks/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/UkatoSpeaks/UkatoSpeaks/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </p>
 
