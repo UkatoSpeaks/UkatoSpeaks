@@ -1,200 +1,57 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Anurag%20Chaudhary&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20%2F%20Full%20Stack%20Engineer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Anurag Chaudhary banner" />
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Anurag Chaudhary</h1>
 
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" alt="wave" /> I'm <b>Anurag Chaudhary</b></h1>
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<h3 align="center"><b>AI / Full Stack Engineer · Building Agentic AI Systems</b></h3>
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
 
+## 📊 GitHub Stats & Trophies
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1200&color=4FC3F7&center=true&vCenter=true&width=520&height=40&lines=AI+%2F+Full+Stack+Engineer;Building+agentic+AI+systems;FastAPI+%C2%B7+LangGraph+%C2%B7+Next.js" alt="AI / Full Stack Engineer · Building agentic AI systems · FastAPI · LangGraph · Next.js" />
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ukatospeaks"><img src="https://www.gitskins.com/api/section/stats?username=ukatospeaks&theme=github-dark&mode=dark" alt="ukatospeaks's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=ukatospeaks&theme=nightowl&hide_border=true&cache_seconds=86400" alt="ukatospeaks's GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
-  CS Undergrad <b>@Graphic Era University</b> ('27) | AI Engineer Intern <b>@Tsole Technologies</b> | FastAPI · PostgreSQL · <b>LangGraph · LangChain · RAG · ChromaDB</b> | Next.js · React · TypeScript | Building <b>Kavach</b>, <b>Patchwork</b> & <b>ApplyAI</b> | Open to <b>AI / Full Stack</b> roles
+  <img src="https://www.gitskins.com/api/section/stack?username=ukatospeaks&theme=github-dark&mode=dark" alt="Top Languages" />
 </p>
-
 <p align="center">
-  <a href="https://ukato.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/anurag-chaudhary-238625309/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/AnuragGeeK"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="mailto:chaudharyanurag801@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://leetcode.com/u/bzh1j00hdw/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="https://drive.google.com/file/d/1JOfAzHBVIiVa_inQVP9LWPt7wVItPLy2/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
+  <img src="https://www.gitskins.com/api/section/stats?username=ukatospeaks&theme=github-dark&mode=dark" alt="Anurag Chaudhary's GitHub Trophies" />
 </p>
-
----
-
-## 🧑‍💻 About Me
-
-<img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="300" alt="Developer at work" />
-
-- 🎓 **CS Undergrad** at **Graphic Era University** — graduating **2027**
-- 🤖 **AI Engineer Intern** at **Tsole Technologies** — agentic workflows, RAG and production backends
-- 🧠 Building **agentic AI systems** with **LangGraph, LangChain and Groq**: multi-agent pipelines, tool use and retrieval
-- ⚙️ Backend-first: **FastAPI · PostgreSQL · Redis · Docker** — APIs, auth, data models and deployment
-- 🌐 Full-stack products with **Next.js, React, TypeScript and Tailwind**, shipped on Vercel
-- 🛡️ Currently shipping **[Kavach](https://kavach-mu-blush.vercel.app)** (AI scam detection) and **[Patchwork](https://github.com/UkatoSpeaks/PatchWork)** (multi-agent coding team)
-- 📫 **Open to AI / Full Stack internships & full-time roles** — [say hi](mailto:chaudharyanurag801@gmail.com)
-
-<br clear="right" />
-
----
-
-## 💼 Experience
-
-### Tsole Technologies
-**AI Engineer Intern** · Apr 2026 – Jun 2026
-
-- ⚙️ Built **FastAPI + PostgreSQL** backend services
-- 🧠 Designed **LangGraph / LangChain** agent workflows
-- 📚 Implemented **RAG pipelines** with **ChromaDB** for retrieval over domain data
-
----
-
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛡️ Kavach</h3>
-      <p>Real-time AI fraud and scam detection for Indian users: checks <b>UPI IDs, links, messages and QR codes</b>.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-        <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq" />
-      </p>
-      <a href="https://kavach-mu-blush.vercel.app"><img src="https://img.shields.io/badge/Live-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Kavach live" /></a>
-      <a href="https://github.com/UkatoSpeaks/Kavach"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Kavach repo" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧩 Patchwork <sub>🚧 In progress</sub></h3>
-      <p>Multi-agent coding team: a <b>lead agent</b> plans fixes for GitHub issues, and <b>coder, tester and reviewer</b> agents work in isolated worktrees.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq" />
-        <img src="https://img.shields.io/badge/Multi--Agent-6E40C9?style=flat-square" alt="Multi-Agent" />
-      </p>
-      <a href="https://github.com/UkatoSpeaks/PatchWork"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Patchwork repo" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📄 ApplyAI</h3>
-      <p>AI job application automation that takes the repetitive work out of the job search.</p>
-      <p>
-        <img src="https://img.shields.io/badge/AI%20Agents-6E40C9?style=flat-square" alt="AI Agents" />
-        <img src="https://img.shields.io/badge/Automation-2C5364?style=flat-square" alt="Automation" />
-        <img src="https://img.shields.io/badge/Full%20Stack-0A66C2?style=flat-square" alt="Full Stack" />
-      </p>
-      <a href="https://job-application-ai-agent-nine.vercel.app"><img src="https://img.shields.io/badge/Live-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="ApplyAI live" /></a>
-      <a href="https://github.com/UkatoSpeaks/job-application-ai-agent"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="ApplyAI repo" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚽ TacticLens</h3>
-      <p>Football tactical analysis: <b>passing networks, PPDA</b>, team-style clustering with <b>K-Means/KNN</b> and AI scouting reports.</p>
-      <p>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-      </p>
-      <a href="https://github.com/UkatoSpeaks/TacticLens"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="TacticLens repo" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🐞 Debugly</h3>
-      <p>AI-native debugging tool that reads <b>stack traces and runtime errors</b> and suggests precise fixes.</p>
-      <p>
-        <img src="https://img.shields.io/badge/AI-6E40C9?style=flat-square" alt="AI" />
-        <img src="https://img.shields.io/badge/Developer%20Tools-2C5364?style=flat-square" alt="Developer Tools" />
-      </p>
-      <a href="https://debugly-h3x4.vercel.app"><img src="https://img.shields.io/badge/Live-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Debugly live" /></a>
-      <a href="https://github.com/UkatoSpeaks/Debugly"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Debugly repo" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔍 Code Reviewer Agent</h3>
-      <p>LLM-powered code review agent built as a <b>LangGraph</b> workflow.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph" />
-        <img src="https://img.shields.io/badge/LLMs-6E40C9?style=flat-square" alt="LLMs" />
-      </p>
-      <a href="https://github.com/UkatoSpeaks/Code-Reviewer-Agent"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code Reviewer Agent repo" /></a>
-    </td>
-  </tr>
-</table>
-
 <p align="center">
-  <b>More:</b> <a href="https://zen-flow-dusky.vercel.app">ZenFlow</a> · <a href="https://github.com/UkatoSpeaks/LeetLens">LeetLens</a> · <a href="https://github.com/UkatoSpeaks?tab=repositories">all repositories →</a>
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=ukatospeaks&theme=github-dark&mode=dark" alt="ukatospeaks's Activity Graph" />
 </p>
 
----
+## 🛠️ Languages & Tools
 
-## 🛠️ Tech Stack
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-<table align="center">
-  <tr>
-    <td align="center"><b>AI / LLM</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=py&theme=dark" height="40" alt="Python" />
-      &nbsp;
-      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
-      <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq" />
-      <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge" alt="ChromaDB" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Machine Learning</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow,opencv&theme=dark" height="40" alt="scikit-learn, PyTorch, TensorFlow, OpenCV" />
-      &nbsp;
-      <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=fastapi,nodejs,ts,js,cpp&theme=dark" height="40" alt="FastAPI, Node.js, TypeScript, JavaScript, C++" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nextjs,react,tailwind&theme=dark" height="40" alt="Next.js, React, Tailwind CSS" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Databases</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase&theme=dark" height="40" alt="PostgreSQL, MongoDB, Redis, Supabase" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,git,vercel,postman&theme=dark" height="40" alt="Docker, Git, Vercel, Postman" /></td>
-  </tr>
-</table>
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
----
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-## 📊 GitHub Stats
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=UkatoSpeaks&show_icons=true&hide_border=true&include_all_commits=true&theme=tokyonight" height="170" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UkatoSpeaks&layout=compact&hide_border=true&theme=tokyonight&hide=html,css,mako,jupyter%20notebook" height="170" alt="Top languages" />
-</p>
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=UkatoSpeaks&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
----
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-## ❤️ Views & Followers
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=ukatospeaks&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=ukatospeaks&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=ukatospeaks&theme=github-dark&mode=dark" />
+</picture>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=UkatoSpeaks&label=Profile%20Views&color=2c5364&style=for-the-badge" alt="Profile views" />
-  <a href="https://github.com/UkatoSpeaks?tab=followers"><img src="https://img.shields.io/github/followers/UkatoSpeaks?label=Followers&style=for-the-badge&color=2c5364&logo=github" alt="GitHub followers" /></a>
-</p>
+<div align="center">
+  <!---->
+</div>
 
-<p align="center">
-  <i>I don't just learn technologies — I build things with them.</i>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="" />
+<p align="center"><sub>Anurag Chaudhary · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ukatospeaks">GitSkins</a></sub></p>
