@@ -75,6 +75,42 @@ const anurag = {
 
 ---
 
+### `$ ls ./projects --top 4`
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/UkatoSpeaks/Kavach">🛡️ Kavach</a></h3>
+      <p>AI scam detector for India. Paste any SMS, link, UPI ID, QR code or screenshot and get an explainable verdict in English and Hindi.</p>
+      <p><a href="https://kavach-scan.vercel.app"><b>Live demo →</b></a></p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/UkatoSpeaks/PatchWork">🧩 Patchwork</a></h3>
+      <p>Multi-agent coding system that fixes GitHub issues. A lead agent plans the fix; coder, tester and reviewer agents carry it out in parallel git worktrees.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/Multi--Agent-1f6feb?style=flat-square" alt="Multi-agent" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/UkatoSpeaks/job-application-ai-agent">🤖 Job Application AI Agent</a></h3>
+      <p>AI co-pilot for job seekers: analyzes job posts, scores ATS match, finds skill gaps, tailors resume bullets and writes cover letters.</p>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/UkatoSpeaks/SayDo">📈 SayDo</a></h3>
+      <p>AI research tool for Indian listed companies. Extracts what management promised on earnings calls and checks it against reported numbers.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/RAG-1f6feb?style=flat-square" alt="RAG" />
+    </td>
+  </tr>
+</table>
+
+---
+
 ### `$ git log --stats`
 
 <p align="center">
@@ -101,19 +137,11 @@ const anurag = {
 <p align="center">
   <a href="https://www.linkedin.com/in/anurag-chaudhary"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:chaudharyanurag801@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://x.com/AnuragGeeK"><img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter / X" /></a>
   <a href="https://github.com/ukatospeaks"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 ---
-
-<!-- Snake: generated daily by .github/workflows/snake.yml into the "output" branch -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/UkatoSpeaks/UkatoSpeaks/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UkatoSpeaks/UkatoSpeaks/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/UkatoSpeaks/UkatoSpeaks/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=110&section=footer" alt="Footer" width="100%" />
