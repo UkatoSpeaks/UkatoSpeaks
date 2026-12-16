@@ -108,17 +108,6 @@ I'm an **AI Engineer** from India who ships AI products end to end: the model wo
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UkatoSpeaks&layout=compact&langs_count=10&card_width=600&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff" alt="Top languages" width="70%" />
 </p>
 
-### `$ git log --graph`
-
-<!-- Drawn from GitHub's own contribution data by .github/workflows/heatmap.yml -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/UkatoSpeaks/UkatoSpeaks/output/heatmap-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UkatoSpeaks/UkatoSpeaks/output/heatmap-light.svg" />
-    <img alt="GitHub contribution heatmap" src="https://raw.githubusercontent.com/UkatoSpeaks/UkatoSpeaks/output/heatmap-dark.svg" width="100%" />
-  </picture>
-</p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=100&section=footer" alt="" width="100%" />
 </p>
